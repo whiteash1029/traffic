@@ -1,0 +1,14 @@
+***Starting server on port 61526 ***
+Loading net-file from 'sumo_files/network.net.xml' ... done (7ms).
+Loading route-files incrementally from 'sumo_files/traffic.rou.xml'
+Loading done.
+Simulation ended at time: 0.00.
+Performance:
+ Duration: 56.22s
+ TraCI-Duration: 0.00s
+ Real time factor: 0
+ UPS: 0.000000
+Vehicles:
+ Inserted: 0
+ Running: 0
+ Waiting: 0
